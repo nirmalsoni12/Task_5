@@ -12,6 +12,8 @@ ul > li {
   margin: 25px;
   padding: 10px;
   display: inline-block;
+  position: relative;
+  bottom: 20;
 }
 
 /* Navigation link style here */
@@ -23,8 +25,9 @@ a {
 
 /* Navigation bar logo style here */
 .logo {
-  margin-right: 100px;
+  margin-right: 80px;
   position: relative;
+  padding: 0px;
   top: 20px;
   left: 50px;
 }
