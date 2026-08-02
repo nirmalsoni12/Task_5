@@ -1,0 +1,95 @@
+/* Default page style here */
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  overflow: none;
+}
+
+/* Navigation bar style here */
+ul > li {
+  list-style: none;
+  margin: 25px;
+  padding: 10px;
+  display: inline-block;
+}
+
+/* Navigation link style here */
+a {
+  text-decoration: none;
+  color: grey;
+  font-size: 20px;
+}
+
+/* Navigation bar logo style here */
+.logo {
+  margin-right: 100px;
+  position: relative;
+  top: 20px;
+  left: 50px;
+}
+
+/* Username button style here */
+.username {
+  float: right;
+  position: relative;
+  top: 29px;
+  right: 30px;
+  font-size: 18px;
+  padding: 12px 8px;
+  border-radius: 15px;
+  background-color: #E6F7FF;
+  color: #42A5F5;
+  border: none;
+}
+
+/* Hero section style here */
+hero_section {
+  display: inline-block;
+}
+
+/* Hero section heading style here */
+h1 {
+  font-size: 38px;
+}
+
+/* First section style here */
+.section_1 {
+  float: left;
+  margin-top: 120px;
+  margin-left: 60px;
+  width: 43vw;
+}
+
+/* Highlighted heading text style here */
+span {
+  color: #2DAFFB;
+}
+
+/* First section paragraph style here */
+.description {
+  font-size: 15px;
+  color: grey;
+  margin-top: 5px;
+  line-height: 1.5;
+}
+
+/* Book service button style here */
+.book {
+  color: white;
+  background-color: #2DAFFB;
+  padding: 30px 70px;
+  text-align: center;
+  margin-top: 30px;
+  border-radius: 20px;
+  font-size: 20px;
+  border: none;
+}
+
+/* Second section image style */
+.section_2 {
+  float: right;
+  position: relative;
+  top: 70px;
+  right: 30px;
+}
