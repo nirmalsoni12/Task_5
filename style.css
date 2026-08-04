@@ -47,8 +47,9 @@ a {
 }
 
 /* Hero section style here */
-hero_section {
+.hero_section {
   display: inline-block;
+  height: 50vh;
 }
 
 /* Hero section heading style here */
@@ -93,6 +94,5 @@ span {
 .section_2 {
   float: right;
   position: relative;
-  top: 20px;
-  right: 100px;
+  left: 50px;
 }
